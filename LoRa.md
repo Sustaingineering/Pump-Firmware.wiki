@@ -1,1 +1,0 @@
-Explanation of how it currently works and what current challenges are
