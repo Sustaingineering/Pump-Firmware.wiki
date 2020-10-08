@@ -9,4 +9,5 @@
 - Install PlatformIO and Workbench IDE extentions.
 - Open VScode in ESP32 folder and disable Workbench IDE for this for this workspace only.
 - Open VScode in Particle folder and disable PlatformIO for this workspace only.
+- Check that you can build successfully for Particle and ESP32.
 - You are all set!
