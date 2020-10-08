@@ -5,6 +5,7 @@
   - click on `advanced`
   - enable `run as administrator`
 - Open SmartGit and clone this repo
+- Make sure that you see some files as `symlinks` in Windows Explorer.
 - Install VScode.
 - Install PlatformIO and Workbench IDE extentions.
 - Open VScode in ESP32 folder and disable Workbench IDE for this for this workspace only.
