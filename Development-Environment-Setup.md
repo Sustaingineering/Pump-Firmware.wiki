@@ -1,1 +1,12 @@
-Fill
+- Install Git Bash and make sure to enable symbolic link support during installation.
+- Install SmartGit and after installation enable `run as administrator` which can be accessed as follows
+  - right click on SmartGit shortcut
+  - click on `properties`
+  - click on `advanced`
+  - enable `run as administrator`
+- Open SmartGit and clone this repo
+- Install VScode.
+- Install PlatformIO and Workbench IDE extentions.
+- Open VScode in ESP32 folder and disable Workbench IDE for this for this workspace only.
+- Open VScode in Particle folder and disable PlatformIO for this workspace only.
+- You are all set!
