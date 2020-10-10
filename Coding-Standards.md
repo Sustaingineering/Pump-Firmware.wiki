@@ -10,10 +10,10 @@
 ## Members:
  - `m_camelCase`
 
-## Public Method:
+## Public Methods:
  - `camelCase`
 
-## Private:
+## Private Methods:
  - `camelCase_`
 
 ## Parameter and Local Variable:
