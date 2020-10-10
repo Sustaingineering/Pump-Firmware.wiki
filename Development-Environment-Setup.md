@@ -12,3 +12,6 @@
 - Open VScode in Particle folder and disable PlatformIO for this workspace only.
 - Check that you can build successfully for Particle and ESP32.
 - You are all set!
+
+## ESP32 Drivers
+https://www.silabs.com/products/development-tools/software/usb-to-uart-bridge-vcp-drivers
