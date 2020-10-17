@@ -6,3 +6,6 @@
 ## Nice to have:
 - [Replace float with int for sensors #67](https://github.com/Sustaingineering/Pump-Firmware/issues/67)
 - [Make counters dynamic #68](https://github.com/Sustaingineering/Pump-Firmware/issues/68)
+
+# Oct 17th Agenda:
+- Firmware dry run for all team members
