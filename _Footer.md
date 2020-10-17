@@ -1,0 +1,1 @@
+[Electrical Team on Notion](https://www.notion.so/Electrical-Team-625875995d884157b4ff47e52587f556)
