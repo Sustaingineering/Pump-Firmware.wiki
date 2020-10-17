@@ -1,8 +1,8 @@
 # Tasks before first farm deployment on Oct 25th
 ## Must to have:
-- https://github.com/Sustaingineering/Pump-Firmware/issues/34
-- https://github.com/Sustaingineering/Pump-Firmware/issues/35
-- https://github.com/Sustaingineering/Pump-Firmware/issues/66
+- [Initial Voltage Sensor Support #34](https://github.com/Sustaingineering/Pump-Firmware/issues/34)
+- [Initial Current Sensor Support #35](https://github.com/Sustaingineering/Pump-Firmware/issues/35)
+- [Figure out the frequency of the publishing #66](https://github.com/Sustaingineering/Pump-Firmware/issues/66)
 ## Nice to have:
 - https://github.com/Sustaingineering/Pump-Firmware/issues/67
 - https://github.com/Sustaingineering/Pump-Firmware/issues/68
