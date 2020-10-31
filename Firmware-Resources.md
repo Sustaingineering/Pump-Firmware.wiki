@@ -1,0 +1,1 @@
+[Electron Pinout](https://docs.particle.io/assets/images/electron/illustrations/electron_pinout.pdf)
