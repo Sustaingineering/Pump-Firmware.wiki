@@ -4,4 +4,6 @@
 - Code Review: https://github.com/Sustaingineering/Pump-Firmware/issues/39 (Tarek and Ryan)
 - Contemplate: is it possible to log debug messages to sd card? is it worth it? Or are sensor data enough? (Shrey) Not as urgent as I thought
 - https://github.com/Sustaingineering/Pump-Firmware/issues/74 (Tarek)
+# Nov 21 Agenda:
+- Update requirements
 - https://www.notion.so/2020-11-14-Electrical-Meeting-643b0592d4c44d3db7172bcd7dc0af84
