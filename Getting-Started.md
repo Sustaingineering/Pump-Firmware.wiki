@@ -2,13 +2,21 @@ Welcome to the Firmware Team!
 =============================
 
 1. What we do
+
 2. Project
+
 2.1. Overview
+
 2.2. Hardware we use
+
 2.3. Software we use
+
 3. Step-by-step guide to running the codebase for the first time
+
 4. Workflow
+
 5. Extra readings and references
+
 
 # 1. What we do
 We are the firmware subteam, part of the UBC Sustaingineering Electrical Team. If you are new to Sustaingineering, check out the [Welcome Package](https://www.notion.so/New-Members-Welcome-Package-e123fe8c05df43fcabc8b73b2d4f7640). 
