@@ -5,11 +5,11 @@ Welcome to the Firmware Team!
 
 2. Project
 
-2.1. Overview
+ 2.1. Overview
 
-2.2. Hardware we use
+ 2.2. Hardware we use
 
-2.3. Software we use
+ 2.3. Software we use
 
 3. Step-by-step guide to running the codebase for the first time
 
