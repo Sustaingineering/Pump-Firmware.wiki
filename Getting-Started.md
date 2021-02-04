@@ -35,4 +35,23 @@ The ESP32 is a microcontroller which is used to read sensor data, store it to an
 The ESP32 is small, low power, inexpensive, and compatible with the Arduino environment, making it convenient to use. 
 More information, including the datasheet, can be found on Notion in the page [ESP32 Docs](https://www.notion.so/ESP32-Docs-e9de4cda10e5468a9bde77637c110031). 
 
-## 2.2.2. 
+## 2.2.2. Particle
+Particle is a company that produces microcontrollers with integrated telecommunications hardware, and a subscription to a data service. We use both the Electron and the Boron boards (the Electron is discontinued). 
+The board may collect data from a sensor suite, similar to the ESP32s, but the primary function is to connect the network on the farm to the internet server. There will be one Particle on the farm, which will communicate over LoRa with the ESP32 network. It will also communicate with a second Particle over the telephone network (known as 'GSM', although we do not use GSM technology). The second Particle will be connected to a web server, so that the data can be published to the internet.
+More information on the Particle boards can be seen on Notion at [Particle Evaluation](https://www.notion.so/Particle-Evaluation-3b8ac207b81849c3b6599e12c8c78b74)
+
+## 2.2.3. LoRa
+LoRa (Long Range) radio is a network architecture that allows for communication over several kilometers without relying on external structures (like telephone towers or satellites). 
+We use breakout boards such as the [RFM95W](https://www.digikey.ca/en/products/detail/adafruit-industries-llc/3072/6005357) for our LoRa radios. This makes it easier to connect to the microcontroller with through-hole pins for testing purposes. 
+We use the RadioHead library to drive the LoRa on both the Particle and the ESP32
+
+## 2.2.4. Sensor Suite/PCB
+The microcontrollers read data from a sensor suite, which will eventually be embedded in a PCB. The data includes things such as the temperature, water flow, voltage output from the solar panel, and so on. This data is converted to digital values by the microcontroller, and passed along the network.
+There is another team within the Electrical Team working on the PCB. From the perspective of the Firmware Team, the PCB is a blackbox.
+
+## 2.2.5. Solar Panels and Pumps
+The solar panels and pumps are installed, maintained, and operated by Enicalsa. Our job is to measure information about these stations, and Sustaingineering has a replica station set up at the UBC Farm, but beyond this test station the operation of the solar panel and pumps are outside of the scope of our project.
+
+## 2.2.6. Internet Server
+The internet server receives data from the Particle, and uploads it to the web. The Software Team built a web app which can process and analyze this data, and display it on a website accessible from anywhere. The Firmware Team must make sure that the data is encoded correctly by the Particle so that it can be interpreted correctly by the server, but beyond this point the server is a blackbox
+
