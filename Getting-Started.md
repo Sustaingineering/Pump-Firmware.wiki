@@ -23,13 +23,13 @@ We are the firmware subteam, part of the UBC Sustaingineering Electrical Team. I
 
 The firmware team is working on the Enicalsa Solar Pumps project, trying to collect data on the operation of solar-powered water pumps to monitor their function and allow engineers to detect and fix issues rapidly.
 
-<img src="https://drive.google.com/file/d/1mGjrVpHyNkTIkdh28NyD0GU6TqbstKLL/preview" alt="An example of a solar-powered water pump that Benito is responsible for" height=350px width=200px>
+<a href="https://drive.google.com/file/d/1mGjrVpHyNkTIkdh28NyD0GU6TqbstKLL/preview"><img src="https://drive.google.com/file/d/1mGjrVpHyNkTIkdh28NyD0GU6TqbstKLL/preview" alt="An example of a solar-powered water pump that Benito is responsible for" height=350px width=200px></a>
 
 We are using microcontrollers to read data from sensors and relay the information back to a server, where the data is uploaded to the internet. This document will help you understand the software and hardware we use to do this, and put you on your way to contributing to this project.
 
 # 2. Project
 # 2.1. Overview
-<img src="https://drive.google.com/file/d/1VV-r0SmyrMXbAVwMeLFuq4Dq88oSZA37/preview" alt="High-level network diagram for the Firmware team" height=550px width=400px>
+<a href="https://drive.google.com/file/d/1VV-r0SmyrMXbAVwMeLFuq4Dq88oSZA37/preview"><img src="https://drive.google.com/file/d/1VV-r0SmyrMXbAVwMeLFuq4Dq88oSZA37/preview" alt="High-level network diagram for the Firmware team" height=550px width=400px></a>
 
 Above is a high-level network diagram of the information flow.
 The solar panels are installed by Benito, and are external to our system. They are the source of our data, but their operation is outside of the scope of this project.
