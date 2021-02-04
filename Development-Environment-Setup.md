@@ -1,16 +1,16 @@
-- Install [Git Bash](https://git-scm.com/downloads) and make sure to enable symbolic link support during installation.
+- Install <a href="https://git-scm.com/downloads" target="_blank">Git Bash</a> and make sure to enable symbolic link support during installation. 
   - NOTE: If you have already installed Git Bash without enabling symbolic links, you will need to reinstall it
-- Install [SmartGit](https://www.syntevo.com/smartgit/download/) and after installation enable `run as administrator` which can be accessed as follows (if you already comfortable with another Git interface then this step is optional, but SmartGit is highly recommended)
+- Install <a href="https://www.syntevo.com/smartgit/download/" target="_blank">SmartGit</a> and after installation enable `run as administrator` which can be accessed as follows (if you already comfortable with another Git interface then this step is optional, but SmartGit is highly recommended)
   - right click on SmartGit shortcut
   - click on `properties`
   - click on `advanced`
   - enable `run as administrator`
 - Open SmartGit and clone this repo
 - Make sure that you see some files as `symlinks` in Windows Explorer.
-- Install [VScode](https://code.visualstudio.com/download).
+- Install <a href="https://code.visualstudio.com/download" target="_blank">VScode</a>.
 - Install PlatformIO and Workbench IDE extentions.
 - Open VScode in ESP32 folder and disable Workbench IDE for this for this workspace only.
-  - If you're unfamiliar with how to install extensions on VSCode, see https://code.visualstudio.com/docs/editor/extension-gallery
+  - If you're unfamiliar with how to install extensions on VSCode, see <a href="https://code.visualstudio.com/docs/editor/extension-gallery" target="_blank">code.visualstudio.com/docs/editor/extension-gallery</a>
   - To disable the extension, go to 'Extensions' (blocks icon on the left bar), gear icon on the Workbench IDE extension, and select 'Disable (Workspace)'
 - Open VScode in Particle folder and disable PlatformIO for this workspace only.
   - To open the Particle folder in VSCode, navigate to the folder in your file explorer, right click, and select "Open with Code"
@@ -25,4 +25,4 @@
 - You are all set!
 
 ## ESP32 Drivers
-https://www.silabs.com/products/development-tools/software/usb-to-uart-bridge-vcp-drivers
+<a href="https://www.silabs.com/products/development-tools/software/usb-to-uart-bridge-vcp-drivers" target="_blank">silabs.com/products/development-tools/software/usb-to-uart-bridge-vcp-drivers</a>
