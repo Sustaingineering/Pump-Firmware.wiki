@@ -84,9 +84,42 @@ If you click on ['Projects'](github.com/Sustaingineering/Pump-Firmware/projects)
 
 Once you have navigated to 'Common', you will see a [kanban board](https://www.projectmanager.com/kanban). You may be familiar with kanban boards from apps such as Trello, or you can click the link provided to learn more. Essentially, they are a way to organize and collaborate on tasks in a clear visual format. 
 
+When you are given a task, the firmware lead will the task to the 'To Do' list, and assign the task to your account. In GitHub, this will create an '[Issue](https://guides.github.com/features/issues/#:~:text=Issues%20are%20a%20great%20way,own%20section%20in%20every%20repository.)', along with an automatically generated number. When you start working on the issue, you will create a new branch with your issue number and a brief description. For example, if you are tasked with reading the temperature on the ESP32 and the issue number is 99, your branch name might be `#99-Get-Temp-On-ESP`. You can also then move your issue from the 'To do' board to the 'In Progress' board.
+
+3. Error checking
+When you run your code, the compiler will automatically try to detect problems and tell you what's wrong. GitHub has a similar feature, and it is located under the 'Actions' tab. You don't need to worry about what's going on behind the scenes just now.
+
+GitHub will automatically try to build any code that you push to a branch on GitHub. It may take a few minutes, but the report will show up in the Actions tab and tell you whether the code built successfully. WARNING: Code may build fine on your local machine, but fail to build on GitHub! Usually this is because you forgot to add a file to your commit.
+
+Before you merge with master, you must make sure that your branch builds on GitHub!
+
 # 2.3.2. VSCode
+[VSCode](https://code.visualstudio.com/download) is an IDE (Integrated Development Environment) made by Microsoft. You must use this IDE, because our setup requires VSCode extensions.
+
+VSCode is easy to get started with, but has some powerful advanced features. If you haven't used VSCode before, you can [start with this introductory video](https://code.visualstudio.com/docs/introvideos/basics), or just jump right in. Just make sure to [install the C++ extension](https://marketplace.visualstudio.com/items?itemName=ms-vscode.cpptools).
 # 2.3.3. PlatformIO
+[PlatformIO](https://marketplace.visualstudio.com/items?itemName=platformio.platformio-ide) is a VSCode extension that makes it easy to write and run Arduino code for the ESP32. 
+
+PlatformIO allows you to build and upload your code to the ESP32 (but not the Particle boards), as well as to communicate with them over a serial interface (i.e. over USB). You can read more in their [Quick Start guide](https://docs.platformio.org/en/latest/integration/ide/vscode.html).
+
+Make sure the PlatformIO is disabled when working on the Particle.
 # 2.3.4. Workbench
+[Workbench](https://marketplace.visualstudio.com/items?itemName=particle.particle-vscode-pack) is a VSCode extension that lets you run code on a Particle board, such as the Electron or Boron. 
+
+Workbench allows you to build and upload your code to the Particle boards (but not the ESP32), as well as to communicate with them over a serial interface. You can read more in their [Docs](https://docs.particle.io/tutorials/developer-tools/workbench/).
+
+Make sure the Workbench is disabled when working on the ESP32.
 # 2.3.5. RadioHead
+RadioHead is a library that provides network communications functions for a number of microcontrollers, including the ESP32 and the Particle. It is already forked in our repo, and our code relies on many of its functions. 
+
+Included in our repo are a number of [example programs](https://github.com/Sustaingineering/Pump-Firmware/tree/master/ESP32/lib/RadioHead/examples) which demonstrate how the library can be used. You can also [read the official documentation here](https://www.airspayce.com/mikem/arduino/RadioHead/index.html).
 # 2.3.6. Notion
+Notion is the homepage of Sustaingineering. All of our teams have pages here, and this is where most of our files, documentation, meeting notes, and more is stored. 
+
+If you haven't already, be sure to read [Intro to Notion](https://www.notion.so/Intro-to-Notion-430a69a915814b4fa27dcdeabdf67d03)
 # 2.3.7. Teams
+Microsoft Teams is our communication platform. This is where we chat with each other, video call, and hang out. 
+
+If you don't already have Teams, read [Setting up Microsoft Teams](https://www.notion.so/Setting-up-Microsoft-Teams-c755119ec8704fdd84b08f4c86fb0b94). Teams is similar to Slack, so if you have used that before you will probably find Teams easy to pick up. You can [read more information on using Teams here](https://www.chorus.co/resources/news/microsoft-teams-a-beginners-guide-to-teams-in-office-365).
+
+NOTE: UBC has disabled a number of features for privacy reasons. One of the biggest downsides is that your Teams name is your CWL, which is often hard to guess. For this reason, we have created a [list of MS Teams names on Notion](https://www.notion.so/290b0112b50c4c42b2bf20d9c61c410c?v=58306c51f09644ea8cb55d8b5ca7a61c), which you can reference to find out who is who.
