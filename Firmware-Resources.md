@@ -4,6 +4,6 @@
 
 [RadioHead Library for LoRa](https://www.airspayce.com/mikem/arduino/RadioHead/classRHMesh.html#details)
 
-[RadioHead Particle Port](https://github.com/rickkas7/RF9X-RK)]
+[RadioHead Particle Port](https://github.com/rickkas7/RF9X-RK)
  
 [Particle Electron API Reference](https://docs.particle.io/reference/device-os/firmware/electron/)
