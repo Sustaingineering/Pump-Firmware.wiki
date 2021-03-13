@@ -9,3 +9,5 @@
 [Particle Electron API Reference](https://docs.particle.io/reference/device-os/firmware/electron/)
 
 [Unit Testing API Reference](https://docs.platformio.org/en/latest/plus/unit-testing.html)
+
+[Connecting the Waterproof DS18B20 Temperature Sensor](https://randomnerdtutorials.com/guide-for-ds18b20-temperature-sensor-with-arduino/)
