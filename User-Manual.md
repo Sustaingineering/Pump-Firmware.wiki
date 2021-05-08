@@ -9,7 +9,7 @@
 ### Uploading the Software
 1. Connect the ESP32 to your computer
 2. Extract/Unzip the Flash Download tool
-3. In the extracted folder, open the flash_download_tool_3.8.5.exe
+3. In the extracted folder, open the Flash Download Tool (Will be named something like: flash_download_tool_3.8.5.exe)
 4. Press Developer Mode then ESP32 DownloadTool
 5. Go back to where you downloaded Flash.zip and extract this file 
 6. Add the extracted files inside Flash.zip to tool (Click the "..." boxes next to the lines to browse and find the files)
