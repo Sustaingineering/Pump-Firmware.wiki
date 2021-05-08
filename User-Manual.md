@@ -13,7 +13,7 @@
 4. Press Developer Mode then ESP32 DownloadTool
 5. Go back to where you downloaded Flash.zip and extract this file 
 6. Add the extracted files inside Flash.zip to tool (Click the "..." boxes next to the lines to browse and find the files)
-7. Next to the files, there is a "@" symbol followed by a box, make sure each file had the right entry next to it
+7. Next to the files, there is a "@" symbol followed by a box, write the following values into those boxes
  * partitions.bin - 0x8000
  * firmware.bin - 0x10000
  * boot_app0.bin - 0xe000
