@@ -4,7 +4,7 @@
 
 **Required Downloads**
 * [Flash Tool Download](https://www.espressif.com/en/support/download/other-tools)
-* From Latest Release: Flash.zip
+* From Latest Release: Flash.zip (See right sidebar on GitHub Code page)
 
 ### Uploading the Software
 1. Connect the ESP32 to your computer
