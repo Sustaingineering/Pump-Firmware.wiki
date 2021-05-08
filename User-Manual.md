@@ -21,5 +21,7 @@
 8. Ensure SPI Speed is 40MHz, SPI MODE is DIO, FLASH SIZE is 32Mbit, and DoNotChngBin is checked
 9. Ensure the COM port is set and BAUD is 115200
 10. Refer to the Picture below to double check are settings are correct
+11. Press Start to begin uploading
+12. Should be complete when the green box says "Finished"
 
 ![Flash Tool](https://user-images.githubusercontent.com/34701860/113491458-d3359f00-9485-11eb-87ea-4420c198a321.png)
