@@ -1,6 +1,7 @@
 # Uploading Software to ESP32
 
 ### Getting Ready
+
 **Required Downloads**
 * [Flash Tool Download](https://www.espressif.com/en/support/download/other-tools)
 * From Latest Release: Flash.zip
