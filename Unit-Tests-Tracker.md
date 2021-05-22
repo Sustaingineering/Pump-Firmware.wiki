@@ -1,6 +1,6 @@
 | 🟥🟩       | Boron | Electron | ESP32 |
 |-------------|-------|----------|-------|
-| SD Card     | 🟥    | 🟥      | 🟥   |
+| SD Card     | 🟥    | 🟥      | 🟩   |
 | Voltage     | 🟥    | 🟥      | 🟥   |
 | Current     | 🟥    | 🟥      | 🟥   |
 | Temperature | 🟥    | 🟥      | 🟥   |
