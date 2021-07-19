@@ -1,10 +1,10 @@
 | 🟥🟩       | Boron | Electron | ESP32 |
 |-------------|-------|----------|-------|
-| SD Card     | 🟥    | 🟥      | 🟩   |
-| Voltage     | 🟥    | 🟥      | 🟥   |
-| Current     | 🟥    | 🟥      | 🟥   |
+| S D Card     | 🟥    | 🟥      | 🟩   |
+| ~~Voltage~~  | 🟥    | 🟥      | 🟥   |
+| ~~Current~~  | 🟥    | 🟥      | 🟥   |
 | Temperature | 🟥    | 🟥      | 🟥   |
-| Waterflow   | 🟥    | 🟥      | 🟥   |
+|~~Waterflow~~| 🟥    | 🟥      | 🟥   |
 | GSM         | 🟥    | 🟥      | 🟥   |
 
 as of May 8, 2021
