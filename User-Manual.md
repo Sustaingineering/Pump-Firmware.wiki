@@ -1,4 +1,15 @@
-# Uploading Software to ESP32
+# Uploading Firmware to Particle (Tarek)
+
+# Setting SD Card variables (Shrey)
+ - max data operations
+ - pump id
+ - number of particles you own
+
+# Particle Console Setup (Jacky)
+
+# IOT Dashboard Setup (Leslie)
+
+# Uploading Firmware to ESP32 (Deprecated)
 
 ### Getting Ready
 
