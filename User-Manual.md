@@ -6,6 +6,10 @@
  - number of particles you own
 
 # Particle Console Setup (Jacky)
+1. Download Particle app from Google Play Store or App Store(IOS)
+2. Create account using app or web page (https://console.particle.io/login) 
+3. Follow Particle app instructions to claim the board
+4. Check both sites: https://console.particle.io/devices and https://console.particle.io/sims, and make sure there is an active device/sim 
 
 # IOT Dashboard Setup (Leslie)
 
