@@ -1,4 +1,4 @@
-# Uploading Firmware to Particle (Tarek)
+# Uploading Firmware to Particle
 - Install [Paricle CLI](https://docs.particle.io/tutorials/developer-tools/cli/)
 - Download latest [release](https://github.com/Sustaingineering/Pump-Firmware/releases) and make sure you have the following files in the same folder
   - Particle.bin
@@ -11,7 +11,7 @@
  - pump id
  - number of particles you own
 
-# Particle Console Setup (Jacky)
+# Particle Console Setup
 1. Download Particle app from Google Play Store or App Store(IOS)
 2. Create account using app or web page (https://console.particle.io/login) 
 3. Follow Particle app instructions to claim the board
