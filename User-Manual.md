@@ -1,5 +1,11 @@
 # Uploading Firmware to Particle (Tarek)
-
+- Install [Paricle CLI](https://docs.particle.io/tutorials/developer-tools/cli/)
+- Download latest release and make sure you have the following files in the same folder
+  - Particle.bin
+  - flash.bat
+  - monitor.bat
+- Double click on flash.bin and follow the instructions until you see 'flash successful'
+- Double click on monitor.bat to see the logs coming from the board.
 # Setting SD Card variables (Shrey)
  - max data operations
  - pump id
