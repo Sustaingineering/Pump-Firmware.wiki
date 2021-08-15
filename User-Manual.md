@@ -1,6 +1,6 @@
 # Uploading Firmware to Particle (Tarek)
 - Install [Paricle CLI](https://docs.particle.io/tutorials/developer-tools/cli/)
-- Download latest release and make sure you have the following files in the same folder
+- Download latest [release](https://github.com/Sustaingineering/Pump-Firmware/releases) and make sure you have the following files in the same folder
   - Particle.bin
   - flash.bat
   - monitor.bat
