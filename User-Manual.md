@@ -1,5 +1,5 @@
 # Uploading Firmware to Particle
-- Install [Paricle CLI](https://docs.particle.io/tutorials/developer-tools/cli/)
+- Install [Particle CLI](https://docs.particle.io/tutorials/developer-tools/cli/)
 - Download latest [release](https://github.com/Sustaingineering/Pump-Firmware/releases) and make sure you have the following files in the same folder
   - Particle.bin
   - flash.bat
