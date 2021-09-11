@@ -46,7 +46,7 @@ The board may collect data from a sensor suite, similar to the ESP32s, but the p
 However, the Particle board is much more expensive than the ESP32, and also has a recurring cost for the data plan, so only one of these is used per farm.
 More information on the Particle boards can be seen on Notion at [Particle Evaluation](https://www.notion.so/Particle-Evaluation-3b8ac207b81849c3b6599e12c8c78b74)
 
-## 2.2.3. LoRa
+## 2.2.3. LoRa (Deprecated) 
 LoRa (Long Range) radio is a network architecture that allows for communication over several kilometers without relying on external structures (like telephone towers or satellites). 
 We use breakout boards such as the [RFM95W](https://www.digikey.ca/en/products/detail/adafruit-industries-llc/3072/6005357) for our LoRa radios. This makes it easier to connect to the microcontroller with through-hole pins for testing purposes. 
 We use the RadioHead library to drive the LoRa on both the Particle and the ESP32
