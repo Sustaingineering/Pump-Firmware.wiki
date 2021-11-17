@@ -1,4 +1,3 @@
-# Outline
 1. [User Manual](https://github.com/Sustaingineering/Pump-Firmware/wiki/01-User-Manual)
 1. [Getting Started](https://github.com/Sustaingineering/Pump-Firmware/wiki/02-Getting-Started)
 1. [Development Environment Setup](https://github.com/Sustaingineering/Pump-Firmware/wiki/03-Development-Environment-Setup)
