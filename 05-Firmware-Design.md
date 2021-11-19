@@ -20,6 +20,8 @@ to run a script in Windows, open `cmd` as administrator. Then navigate to the pa
 
 # 2 Sensors
 
-# 3 Hardware Modules: SdCard, RTC, GSM
+# 3 Hardware Modules: SdCard, Rtc, Gsm
 
-# 4 Main and Pin Config
+# 4 Software Modules: PersistentData, Logger
+
+# 5 Main and Pin Config
