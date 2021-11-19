@@ -8,5 +8,3 @@
 1. [Particle Webhook Setup](https://github.com/Sustaingineering/Pump-Firmware/wiki/08-Particle-Webhook-Setup)
 1. [Sensors Hierarchy](https://github.com/Sustaingineering/Pump-Firmware/wiki/09-Sensors-Hierarchy)
 1. [Unit Tests Tracker](https://github.com/Sustaingineering/Pump-Firmware/wiki/10-Unit-Tests-Tracker)
-
-<img width=400 src="https://raw.githubusercontent.com/wiki/Sustaingineering/Pump-Firmware/files/electron.jpg"></img>
