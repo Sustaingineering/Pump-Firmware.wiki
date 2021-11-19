@@ -19,7 +19,7 @@ A symbolic link is a file that points to another file. They work like shortcuts 
 to run a script in Windows, open `cmd` as administrator. Then navigate to the path where the script is and run `.\create_symlinks.bat`.
 
 # 2 Sensors
-
+<img width=1000 src="https://raw.githubusercontent.com/wiki/Sustaingineering/Pump-Firmware/files/sensors.png"></img>
 # 3 Hardware Modules: SdCard, Rtc, Gsm
 
 # 4 Software Modules: PersistentData, Logger
