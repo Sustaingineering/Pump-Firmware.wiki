@@ -20,7 +20,8 @@ to run a script in Windows, open `cmd` as administrator. Then navigate to the pa
 
 # 2 Sensors
 <img width=1000 src="https://raw.githubusercontent.com/wiki/Sustaingineering/Pump-Firmware/files/sensors.png"></img>
-# 3 Hardware Modules: SdCard, Rtc, Gsm
+# 3 Hardware Modules:
+<img width=1000 src="https://raw.githubusercontent.com/wiki/Sustaingineering/Pump-Firmware/files/hardware.png"></img>
 
 # 4 Software Modules: PersistentData, Logger
 
