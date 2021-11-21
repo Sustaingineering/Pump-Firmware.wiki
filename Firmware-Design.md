@@ -11,7 +11,7 @@ Includes header and source files that are compiled only for ESP32 as well as sym
 Includes header and source files that are compiled only for Particle as well as symbolic links to files in Common folder.
 
 ## 1.4 Symbolic Links
-A symbolic link is a file that points to another file. They work like shortcuts in Windows. They are used in Particle and ESP32 folders to point to files in Common. In Windows, symbolic links can be created using `mklink` in command line. The process of creating symbolic links in this repository is automated via scripts. Running these scripts deletes and recreates the symbolic links. To do so, in Windows, open `cmd` as administrator. Then navigate to the repository path and run `.\create_all_symlinks.bat`.
+A symbolic link is a file that points to another file. They work like shortcuts in Windows. They are used in Particle and ESP32 folders to point to files in Common. In Windows, symbolic links can be created using `mklink` in command line. The process of creating symbolic links in this repository is automated via scripts. Running these scripts deletes and recreates the symbolic links. To do so, in Windows, open `cmd` as administrator. Then navigate to the repository path and run `.\create-all-symlinks.bat`.
 
 # 2 Sensors
 <img width=1000 src="https://raw.githubusercontent.com/wiki/Sustaingineering/Pump-Firmware/files/sensors.png"></img>
